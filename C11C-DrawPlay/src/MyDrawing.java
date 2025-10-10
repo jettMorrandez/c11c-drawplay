@@ -20,7 +20,11 @@ public class MyDrawing extends JPanel {
 	public void paintComponent(Graphics g) {
 		cat.draw(g, 50, 50);
 		mouse.draw(g, 250, 250);
+<<<<<<< HEAD
 		mouse2.draw(g, 50, 250);
+=======
+		cat2.draw(g, 250, 50);
+>>>>>>> conflict1
 		}
 	
 	/**
