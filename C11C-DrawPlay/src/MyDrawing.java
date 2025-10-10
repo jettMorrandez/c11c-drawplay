@@ -8,20 +8,19 @@ public class MyDrawing extends JPanel {
 	private Cat cat;
 	private Mouse mouse;
 	private Mouse mouse2;
-	private Cat cat2;
 	public MyDrawing() 
 	{
 		// Add critters to the drawing
 		cat = new Cat();
 		mouse = new Mouse();
-		cat2 = new Cat();
+		mouse2 = new Mouse();
 	}
 	// paintComponent is called automatically when the frame needs
 	// to display (e.g., when the program starts)
 	public void paintComponent(Graphics g) {
 		cat.draw(g, 50, 50);
 		mouse.draw(g, 250, 250);
-		cat2.draw(g, 200, 50);
+		mouse2.draw(g, 150, 250);
 		}
 	
 	/**
