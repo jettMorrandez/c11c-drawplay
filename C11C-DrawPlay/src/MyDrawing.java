@@ -21,7 +21,7 @@ public class MyDrawing extends JPanel {
 	public void paintComponent(Graphics g) {
 		cat.draw(g, 50, 50);
 		mouse.draw(g, 250, 250);
-		cat2.draw(g, 200, 50);
+		cat2.draw(g, 250, 50);
 		}
 	
 	/**
